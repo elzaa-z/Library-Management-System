@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sq">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Katalogu - BiblioNet</title>
+        <link rel="stylesheet" href="">
+    </head>    
+    <body>
+        <header>
+            <div class="container nav-container">
+                <a href="index.html" class="logo">Biblio<span>Net</span></a>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Ballina</a></li>
+                        <li><a href="Catalog.html" class="active">Katalogu</a></li>
+                        <li><a href="">Rreth Nesh</a></li>
+                        <li><a href=""class=btn-nav btn-primary>Regjistrohu</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main class="container section-padding">
+            <h1 class="section title">Katalogu i Librave</h1>
+            <div class="catalog-layout">
+                
+                 <aside class="sidebar">
+                    <h3>Kerko & Filtro</h3>
+                    <div class="form-group">
+                        <label for="searchInput">Kërko titullin:</label>
+                        <input type="text" id="searchInput" placeholder="Shkruaj emrin e librit...">
+                    </div>
+                    <div class="form-group">
+                        <label for="categoryFilter">Kategoria:</label>
+                        <select id="categoryFilter">
+                            <option value="all">Të gjitha kategoritë</option>
+                            <option value="teknologji">Teknologji</option>
+                            <option value="letersi">Letërsi shqipe</option>
+                            <option value="shkence">Shkencë</option>
+                            <option value="ngjarje te verteta">Ngjarje të vërteta</option>
+                            <option value="shendeti mendor">Shëndeti mendor</option>
+                        </select>
+                    </div>
+                 </aside>
+
+                 
+                 <section class="catalog-content">
+                    <div class="cards-flex" id="bookList">
+                        <article class="card book-item" data-catagory="teknologji">
+                            <div class="card-body">
+                                <span class="badge">Teknologji</span>
+                                <h3>Clean Code</h3>
+                                <p class="author">Robert C. Martin</p>
+                                <p class="status avaible">Statusi:I lirë</p>
+                                <button class="btn btn-primary btn-borrow">Rezervo Librin</button>
+                             </div>
+                         </article>
+                         <article class="card book-item" data-catagory="letersi">
+                            <div class="card-body">
+                                <span class="badge">Letërsi</span>
+                                <h3>Prilli i Thyer</h3>
+                                <p class="author">Ismail Kadare</p>
+                                <p class="status avaible">Statusi:I lirë</p>
+                                <button class="btn btn-primary btn-borrow">Rezervo Librin</button>
+                            </div>
+                         </article>
+
+                         <article class="card book-item" data-category="shkence">
+                            <div class="card-body">
+                                <span class="badge">Shkencë</span>
+                                <h3>Sapiens</h3>
+                                <p class="author">Yuval Noah Harari</p>
+                                <p class="status unavailable">Statusi: I huazuar</p>
+                                <button class="btn btn-outline" disabled>I padisponueshëm</button>
+                            </div>
+                         </article>
+
+                         <article class="card book-item" data-category="teknologji">
+                            <div class="card-body">
+                                <span class="badge">Teknologji</span>
+                                <p class="author">Douglas Crockford</p>
+                                <p class="status avaible">Statusi: I lirë</p>
+                                <button class="btn btn-primary btn-borrow">Rezervo Librin</button>
+
+                            </div>
+                         </article>
+                    </div>
+                 </section>
+            </div>   
+        </main>
+        <footer>
+            <div class="container footer-flex">
+                <p>2026 BiblioNet - Sistemi i Menaxhimit te Biblotekes.</p>
+                <p>Prishtine, Kosove | info@biblionet.com</p>
+            </div>
+        </footer>
+    </body>
+</html>    
