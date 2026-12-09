@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyqu - BiblioNet</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Biblio<span>Net</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="Catalog.html">Katalogu</a></li>
+                    <li><a href="about.html">Rreth Nesh</a></li>
+                    <li><a href="Login.html" class="btn-nav active">Kyçu</a></li>
+                    <li><a href="" class="btn-nav btn-primary">Regjistrohu</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ <main class="auth-wrapper">
+     <section class="auth-card">
+         <h2>Kyçu në Llogari</h2>
+         <form id="loginForm">
+             <div class="form-group">
+                 <label for="loginEmail">Email adresa:</label>
+                 <input type="email" id="loginEmail" required placeholder="emri@shembull.com">
+             </div>
+
+             <div class="form-group">
+                 <label for="loginPassword">Fjalëkalimi:</label>
+                 <div class="password-wrapper">
+                     <input type="password" id="loginPassword" required placeholder="Shkruaj fjalëkalimin">
+                     <button type="button" class="toggle-password" data target="loginPassword">Shfaq</button>
+                 </div>
+             </div>
+
+             <div class="form-group checkbox-group">
+                 <input type="checkbox" id="rememberMe">
+                 <label for="rememberMe">Më mbaj të kyçur</label>
+             </div>
+
+             <button type="submit" class="btn btn-primary btn-block">Kyçu</button>
+         </form>
+         <p class="auth-footer">Nuk keni llogari? <a href="register.html">Regjistrohu</a></p>
+     </section>
+ </main>
+
+ <footer>
+     <div class="container footer-flex">
+         <p> 2026 BiblioNet - Sistemi i Menaxhimit të Bibliotekës.</p>
+         <p>Prishtinë, Kosovë | info@biblionet.com</p>
+     </div>
+ </footer>
+
+</body> 
+</html>
