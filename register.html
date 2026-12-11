@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regjistrohu - BiblioNet</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Biblio<span>Net</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="Catalog.html">Katalogu</a></li>
+                    <li><a href="about.html">Rreth Nesh</a></li>
+                    <li><a href="Login.html" class="btn-nav">Kyçu</a></li>
+                    <li><a href="register.html" class="btn-nav btn-primary active">Regjistrohu</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <h2>Krijo llogari të re</h2>
+            <form id="regjisterForm">
+                <div class="form-group">
+                    <label for="fullName">Emri dhe Mbiemri:</label>
+                    <input type="text" id="fullName" required placeholder="Filan Fisteku">
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail">Email adresa:</label>
+                    <input type="email" id="regEmail" required placeholder="emri@shembull.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="roleSelect">Lloji i anëtarësimit:</label>
+                    <select id="roleSelect" required>
+                        <option value="">Zgjedh rolin...</option>
+                        <option value="student">Student</option>
+                        <option value="profesor">Profesor/Hulumtues</option>
+                        <option value="lexues">Lexues i përgjithshëm</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Gjinia:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="M" required>Mashkull</label>
+                        <label><input type="radio" name="gender" value="F">Femër</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">Fjalëkalimi:</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="regPassword" required placeholder="Minimum 6 karaktere">
+                        <button type="button" class="toggle-password" data-target="regPassword">Shfaq</button>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-gropu">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">Pranoj rregulloren e bibliotekës</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Regjistrohu</button>
+            </form>
+            <p class="auth-footer">Keni tashmë një llogari? <a href="login.html">Kyçu këtu</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-flex">
+            <p>2026 BiblioNet - Sistemi i Menaxhimit të Bibliotekës</p>
+            <p>Prishtinë, Kosovë | info@biblionet.com</p>
+        </div>
+    </footer>
+</body>
+</html>
