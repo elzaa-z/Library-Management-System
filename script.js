@@ -58,4 +58,50 @@ document.addEventListener("DOMContentLoaded", () => {
     if (searchInput) searchInput.addEventListener("input", filterBooks);
     if (categoryFilter) categoryFilter.addEventListener("change", filterBooks);
 
+const borrowButtons = document.querySelectorAll(".btn-borrow");
+borrowButtons.forEach(btn => {
+    btn.addEventListener("click", () =>{
+        alert("Libri u rezervua me sukses! Ju lutem të paraqiteni në bibliotekë brenda 24 orëve.");
+    });
+});
+
+const loginForm = document.getElementById("loginForm");
+if(loginForm){
+    loginForm.addEventListener("submit", (e) =>{
+        e.preventDefault();
+        alert("Kyçja u krye me sukses!");
+        window.location.href = "index.html";
+    });
+}
+
+const registerForm = document.getElementById("registerForm");
+if(registerForm){
+    registerForm.addEventListener("submit", (e) =>{
+        e.preventDefault();
+        alert("Regjistrimi u krye me sukses! Tani mund të kyçeni.");
+        window.location.href = "login.html";
+    });
+}
+
+const quickSearchForm = document.getElementById("quickSearchForm");
+const quickSearchInput = document.getElementById("quickSearchInput");
+
+if(quickSearchForm && quickSearchInput){
+    quickSearchForm.addEventListener("submit", (e) =>{
+        e.preventDefault();
+        const query = quickSearchInput.value.trim();
+        if(query){
+            window.location.href = 'catalog.html?search=${encodeURIComponent(query)}';
+        }else{
+            window.location.href = "Catalog.html";
+        }
+    });
+}
+
+const urlParams = new URLSearchParams(window.location.search);
+const initialSearch = urlParams.get("search");
+if(initialSearch && searchInput){
+    searchInput.value = initialSearch;
+    filterBooks();
+}
 });
